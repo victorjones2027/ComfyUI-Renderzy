@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-renderzy"
+description = "Cloud AI video and image generation nodes for ComfyUI (MiniMax H3, HappyWan 48kHz audio, Wan 3.0 US/EU, Qwen Image, Seedream 5.5) on pay-per-clip non-expiring credits from $3.99."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/victorjones2027/ComfyUI-Renderzy"
+Documentation = "https://renderzy.com/docs/"
+
+[tool.comfy]
+PublisherId = "renderzy"
+DisplayName = "ComfyUI-Renderzy (MiniMax H3, Wan 3.0, HappyWan Cloud Video API)"
+Icon = "https://renderzy.com/favicon.svg"

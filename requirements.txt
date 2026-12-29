@@ -1,0 +1,1 @@
+# Zero external packages required beyond standard ComfyUI (Python 3.9+, numpy, Pillow, torch).
