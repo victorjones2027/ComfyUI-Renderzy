@@ -42,8 +42,7 @@
         "16:9",
         false,
         "",
-        "",
-        "https://renderzy.com",
+        "renderzy",
         10.0,
         30
       ]
@@ -64,8 +63,7 @@
       ],
       "properties": { "Node name for S&R": "RenderzyBalanceNode" },
       "widgets_values": [
-        "",
-        "https://renderzy.com"
+        ""
       ]
     }
   ],
