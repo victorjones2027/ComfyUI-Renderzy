@@ -1,5 +1,7 @@
 # ComfyUI-Renderzy (Cloud MiniMax H3, HappyWan 48kHz Audio & Wan 3.0 Nodes)
 
+![12 GB VRAM Local OOM vs Pay-Per-Clip Cloud Video API (docs/12gb-vram-vs-cloud-api-2026.png)](docs/12gb-vram-vs-cloud-api-2026.png)
+
 Lightweight, zero-bloat custom nodes for **ComfyUI** that offload **MiniMax H3**, **HappyWan (48 kHz synchronized native audio)**, **Wan 3.0 (US/EU accessible with zero HTTP 451)**, **Qwen Image 2.1/3.0**, and **Seedream 5.5** to the [Renderzy REST API v1](https://renderzy.com/docs/).
 
 Built for 8-16 GB VRAM machines that hit local OOM errors or 20-minute renders on MiniMax H3 / Wan 3.0 — run cloud clips on **one-time non-expiring credits starting at [$3.99 Trial = 7 MiniMax H3 clips](https://renderzy.com/pricing/#trial)** (no monthly subscription, **100% automatic refund on failed renders**, **7-day full refund on unused packs**).
