@@ -1,0 +1,79 @@
+{
+  "last_node_id": 3,
+  "last_link_id": 0,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "Note",
+      "pos": [40, 40],
+      "size": [420, 170],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "title": "Zero-OOM Cloud MiniMax H3 (12GB VRAM Safe)",
+      "properties": {},
+      "widgets_values": [
+        "Offload MiniMax H3 Text-to-Video to Renderzy Cloud API (0 GB local GPU VRAM required).\n\n1. Set RENDERZY_API_KEY env var or paste key in node (create at https://renderzy.com/account/#api-keys?utm_source=comfyui&utm_campaign=pmf10d)\n2. 768P-lite 5s = 5 credits (~$0.43-$0.57/clip; $3.99 Trial = 35 non-expiring credits = 7 clips)\n3. Failed upstream renders auto-refund 100%."
+      ]
+    },
+    {
+      "id": 2,
+      "type": "RenderzyVideoNode",
+      "pos": [40, 250],
+      "size": [420, 340],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        { "name": "first_frame", "type": "IMAGE", "link": null }
+      ],
+      "outputs": [
+        { "name": "video_path", "type": "STRING", "links": null, "slot_index": 0 },
+        { "name": "download_url", "type": "STRING", "links": null, "slot_index": 1 },
+        { "name": "job_id", "type": "STRING", "links": null, "slot_index": 2 },
+        { "name": "metadata_json", "type": "STRING", "links": null, "slot_index": 3 }
+      ],
+      "properties": { "Node name for S&R": "RenderzyVideoNode" },
+      "widgets_values": [
+        "Slow cinematic dolly-in on a ceramic pour-over coffee dripper in warm morning sunlight, rising steam, 35mm film texture",
+        "minimax-h3",
+        "768P-lite",
+        5,
+        "16:9",
+        false,
+        "",
+        "",
+        "https://renderzy.com",
+        10.0,
+        30
+      ]
+    },
+    {
+      "id": 3,
+      "type": "RenderzyBalanceNode",
+      "pos": [500, 250],
+      "size": [320, 140],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        { "name": "paid_credits", "type": "INT", "links": null, "slot_index": 0 },
+        { "name": "bonus_credits", "type": "INT", "links": null, "slot_index": 1 },
+        { "name": "summary", "type": "STRING", "links": null, "slot_index": 2 }
+      ],
+      "properties": { "Node name for S&R": "RenderzyBalanceNode" },
+      "widgets_values": [
+        "",
+        "https://renderzy.com"
+      ]
+    }
+  ],
+  "links": [],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": { "scale": 1.0, "offset": [0, 0] }
+  },
+  "version": 0.4
+}

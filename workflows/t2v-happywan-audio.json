@@ -1,0 +1,59 @@
+{
+  "last_node_id": 2,
+  "last_link_id": 0,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "Note",
+      "pos": [40, 40],
+      "size": [440, 160],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "title": "HappyWan Cinema Video + Native 48kHz Audio (Zero OOM)",
+      "properties": {},
+      "widgets_values": [
+        "Generate synchronized 48kHz native audio + cinema video in a single pass via Renderzy Cloud API.\n480P 5s = 6 credits (~$0.52-$0.68/clip); supports 5s, 10s, or 15s clips with zero local VRAM.\nAPI Keys: https://renderzy.com/account/#api-keys?utm_source=comfyui&utm_campaign=pmf10d"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "RenderzyVideoNode",
+      "pos": [40, 240],
+      "size": [440, 340],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        { "name": "first_frame", "type": "IMAGE", "link": null }
+      ],
+      "outputs": [
+        { "name": "video_path", "type": "STRING", "links": null, "slot_index": 0 },
+        { "name": "download_url", "type": "STRING", "links": null, "slot_index": 1 },
+        { "name": "job_id", "type": "STRING", "links": null, "slot_index": 2 },
+        { "name": "metadata_json", "type": "STRING", "links": null, "slot_index": 3 }
+      ],
+      "properties": { "Node name for S&R": "RenderzyVideoNode" },
+      "widgets_values": [
+        "Cozy coastal vinyl record cafe at golden sunset, spinning vinyl turntable gleaming in warm light while gentle acoustic guitar and distant ocean waves play naturally, smooth dolly-in",
+        "happywan",
+        "480P",
+        5,
+        "16:9",
+        true,
+        "",
+        "",
+        "https://renderzy.com",
+        10.0,
+        36
+      ]
+    }
+  ],
+  "links": [],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": { "scale": 1.0, "offset": [0, 0] }
+  },
+  "version": 0.4
+}

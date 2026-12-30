@@ -36,3 +36,18 @@ python -m unittest discover -s tests -v
 
 ## License
 MIT
+
+## Ready-to-Import Zero-OOM Workflows (12 GB VRAM Safe)
+
+Drag and drop any JSON file from [`workflows/`](./workflows/) directly into ComfyUI to run cloud AI video with **0 GB local GPU VRAM** (no local Wan/MiniMax weight downloads, no OOM crashes):
+
+| Workflow JSON | Model | Spec & Credits | Best For |
+| :--- | :--- | :--- | :--- |
+| [`workflows/t2v-minimax-h3.json`](./workflows/t2v-minimax-h3.json) | `minimax-h3` | `768P-lite` · `5s` · `5 cr` (`~$0.43-$0.57`) | Fastest lowest-cost T2V B-roll (`$3.99` Trial = 7 clips) |
+| [`workflows/i2v-wan-3-0-audio.json`](./workflows/i2v-wan-3-0-audio.json) | `seedream-5-5` → `wan-3-0` | `480P` · `5s` · Native 48kHz Audio · US/EU | First-Frame I2V with audio & zero HTTP 451 geo-blocks |
+| [`workflows/t2v-happywan-audio.json`](./workflows/t2v-happywan-audio.json) | `happywan` | `480P` · `5s-15s` · Native 48kHz Audio · `6 cr` | Single-pass cinema video with synchronized dialogue/foley |
+
+### 12 GB VRAM Zero-OOM Quickstart
+1. Create an API key at [renderzy.com/account/#api-keys](https://renderzy.com/account/#api-keys?utm_source=comfyui&utm_campaign=pmf10d) (2 free verified image credits; `$3.99` non-expiring Trial = 35 credits; 100% auto-refund on failed renders).
+2. Set `RENDERZY_API_KEY=rzy_live_...` in your ComfyUI environment (or paste it into the node's `api_key` input).
+3. Drag any JSON from `workflows/` onto the ComfyUI canvas and click **Queue Prompt**.
